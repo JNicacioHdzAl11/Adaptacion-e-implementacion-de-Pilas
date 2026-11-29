@@ -1,56 +1,56 @@
-# Adaptación e Implementación de Colas (Queues)
+# Adaptación e Implementación de Pilas
 
 ## Descripción
-Implementación de una estructura de datos tipo **Cola (Queue)** en Java, utilizando nodos enlazados.
+Implementación de una estructura de datos tipo **Pila (Stack)** en Java, utilizando nodos enlazados.
 
-La cola trabaja bajo el principio **FIFO (First In, First Out)**, es decir, el primer elemento en entrar es el primero en salir.
+La pila trabaja bajo el principio **LIFO (Last In, First Out)**, es decir, el último elemento en entrar es el primero en salir.
 
-## Operaciones de la Cola
+## Operaciones de la Pila
 
-### 1. Enqueue (Agregar elemento)
-Permite insertar un nuevo elemento al final de la cola.
+### 1. Push (Apilar elemento)
+Permite insertar un nuevo elemento en la parte superior de la pila.
 
 <p align="center">
-  <img width="275" src="https://github.com/user-attachments/assets/da9e9938-eeb3-4c8d-ac86-471bcbb7967d" />
-  <img width="280" src="https://github.com/user-attachments/assets/aad4ae0c-1de1-40a1-a713-3da548780b98" />
-  <img width="281" src="https://github.com/user-attachments/assets/e12c0e4c-fb3d-4c39-91a5-a4570766d7ef" />
-  <img width="277" src="https://github.com/user-attachments/assets/9c5e1e66-be60-408f-89fc-6c3e0031a355" />
-  <img width="289" src="https://github.com/user-attachments/assets/3d83a542-3b64-42c7-a5af-9aa84d7e1f63" />
+  <img width="251" src="https://github.com/user-attachments/assets/b3618d85-f03c-4bf8-88b0-bec25639ec2c" />
+  <img width="275" src="https://github.com/user-attachments/assets/a6e1e80c-7f5c-41ca-b496-41af0e5d4986" />
+  <img width="268" src="https://github.com/user-attachments/assets/2cc48865-a611-4a5e-a105-47891f2b26ec" />
+  <img width="257" src="https://github.com/user-attachments/assets/3b5c3823-1b16-413a-b959-a07a55fb80e8" />
+  <img width="248" src="https://github.com/user-attachments/assets/ee94b36f-e96a-4d19-a19f-3740596ae73c" />
 </p>
 
-### 2. Dequeue (Eliminar elemento)
-Permite eliminar el primer elemento que se encuentra al frente de la cola.
+### 2. Pop (Desapilar elemento)
+Permite eliminar el elemento que se encuentra en la parte superior de la pila.
 
 <p align="center">
-  <img width="265" src="https://github.com/user-attachments/assets/4c416688-7135-4685-bb3d-f0442c4a2613" />
+  <img width="250" src="https://github.com/user-attachments/assets/8e6745c4-83f5-4ea0-a947-cad4acd44224" />
 </p>
 
-### 3. Peek (Consultar frente)
-Permite consultar el primer elemento de la cola sin eliminarlo.
+### 3. Peek (Consultar cima)
+Permite consultar el elemento que está en la parte superior sin eliminarlo.
 
 <p align="center">
-  <img width="260" src="https://github.com/user-attachments/assets/3423463f-1dca-464c-8847-8f388cadcf79" />
+  <img width="250" src="https://github.com/user-attachments/assets/9c08d74c-c1f0-45fe-b107-e39fb7b8c8d1" />
 </p>
 
 ### 4. Verificar si está vacía
-Comprueba si la cola contiene elementos.
+Comprueba si la pila contiene elementos.
 
 <p align="center">
-  <img width="294" src="https://github.com/user-attachments/assets/881202f2-23f1-4364-b0d0-f2cbba644a07" />
+  <img width="250" src="https://github.com/user-attachments/assets/65efe931-99d3-4905-b4e1-c118f2610bde" />
 </p>
 
 ### 5. Consultar tamaño
-Muestra la cantidad de elementos almacenados en la cola.
+Muestra la cantidad de elementos almacenados en la pila.
 
 <p align="center">
-  <img width="275" src="https://github.com/user-attachments/assets/dd437d7a-94f4-4500-b904-a5c62b2ad11b" />
+  <img width="250" src="https://github.com/user-attachments/assets/092bb439-8537-4307-b40a-eaa7b9f4b2da" />
 </p>
 
-### 6. Mostrar cola completa
-Permite visualizar todos los elementos almacenados, comenzando desde el frente hasta el último nodo.
+### 6. Mostrar pila completa
+Permite visualizar todos los elementos almacenados, comenzando desde la cima hasta el último nodo.
 
 <p align="center">
-  <img width="401" src="https://github.com/user-attachments/assets/c76e3885-55db-48db-bf5d-bb336fa71406" />
+  <img width="335" src="https://github.com/user-attachments/assets/4a5e7508-daad-420e-ad7f-92d602cbda48" />
 </p>
 
 ## Tecnologías utilizadas
