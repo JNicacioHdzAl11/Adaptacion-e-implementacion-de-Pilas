@@ -5,6 +5,7 @@
 package com.uthh.edd.unidad2.pilas;
 
 /**
+ * Clase principal para realizar pruebas de la estructura Pila.
  *
  * @author Lenovo_PC
  */
@@ -13,6 +14,11 @@ import java.util.Scanner;
 
 public class PilaMain {
 
+    /**
+     * Método principal que ejecuta el menú de operaciones de la pila.
+     *
+     * @param args Argumentos de la línea de comandos.
+     */
     public static void main(String[] args) {
 
         Scanner teclado = new Scanner(System.in);
